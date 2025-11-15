@@ -1,0 +1,8 @@
+{
+  "ActorRegistry": "0xa1780cd2bC38af76E52da365c0E5B6d6C1CC3801",
+  "TraceNFT": "0xC0A5d3a4EBCA5820B173F51c0170D4aA76d2Ce62",
+  "PassportEvents": "0x6cB4ba8d009670B9ae3De01597C0Be99d65Eef45",
+  "chainId": 252501,
+  "network": "didlab",
+  "deployer": "0xF85C4f42550f480b689a347304FAF56A29CDA10f"
+}
